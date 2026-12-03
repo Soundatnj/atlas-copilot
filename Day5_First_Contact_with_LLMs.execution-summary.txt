@@ -1,0 +1,6 @@
+Notebook: D:\Training-assessments\day3\New folder\atlas-copilot-day3\Day5_First_Contact_with_LLMs.ipynb
+Code cells: 44
+Executed code cells: 44
+Captured errors: 0
+Authentication errors: 0
+Full cell output: C:\Users\Administrator\.copilot\session-state\55829e14-ea7f-4be9-96d9-6e3549578707\files\Day5_First_Contact_with_LLMs.full-response.txt
